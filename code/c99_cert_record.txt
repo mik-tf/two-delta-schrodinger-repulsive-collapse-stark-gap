@@ -1,0 +1,58 @@
+=== Compiling zero-libm C99 certifier (no -lm, GCC/x86-64 SSE MXCSR) ===
+FMA=0 check: O0_fma=0 O2_fma=0
+FMA=0
+SHA256(-O0)  = 23e77552eb52ec898727b59fc2a8c8936ffa8c0f969e993f0f32fdaea9deae0b
+SHA256(-O2)  = 23e77552eb52ec898727b59fc2a8c8936ffa8c0f969e993f0f32fdaea9deae0b
+SHA256(UBSan)= 23e77552eb52ec898727b59fc2a8c8936ffa8c0f969e993f0f32fdaea9deae0b
+-O0 == -O2 == UBSan+ASan
+=== Paired sabotage controls (--selftest) ===
+PASS exp(-1) remainder cross-check [0x1.78b56362cec04p-2, 0x1.78b56362cef6ep-2]
+PASS c=0 D_lb=[0x1.8e3cfb5aa6f3ep-6, 0x1.8e3cfb5aa7116p-6] (> 0.0243)
+PASS c=0 N_lb=[0x1.8d0dade2009ccp-2, 0x1.8d0dade200a91p-2] (> 0.3877)
+PASS Q=2.0 kp=[0x1.1bde16ad89318p+0,0x1.1bde16ad8935ep+0] km=[0x1.97f7c26efbd9ap-1,0x1.97f7c26efc19ap-1] j=[0x1.3076af9b32e71p-1,0x1.3076af9b3360ap-1] C_curv=[0x1.33e2f6217826p+0,0x1.33e2f621a7adp+0]
+PASS Q=3.0 kp=[0x1.90c541129ed97p+0,0x1.90c541129edfep+0] km=[0x1.6924ece37498dp+0,0x1.6924ece374a4dp+0] j=[0x1.d7bf67a9b5d24p-2,0x1.d7bf67a9b6abp-2] C_curv=[0x1.efb619b86cf6bp+2,0x1.efb619b875d84p+2]
+PASS Q=4.0 kp=[0x1.0460f4bbea4bap+1,0x1.0460f4bbea4cbp+1] km=[0x1.f5d92ecfdc2ccp+0,0x1.f5d92ecfdc3ccp+0] j=[0x1.2e22377ac91e8p-2,0x1.2e22377aca3dp-2] C_curv=[0x1.a35756d166f4ap+3,0x1.a35756d174344p+3]
+PASS Q=6.0 kp=[0x1.80f02042d4f66p+1,0x1.80f02042d502cp+1] km=[0x1.7f089f274c1f6p+1,0x1.7f089f274c202p+1] j=[0x1.6d9d60c54518p-4,0x1.6d9d60c54f08p-4] C_curv=[0x1.64c60bb0074c2p+5,0x1.64c60bb04bf81p+5]
+PASS Q=10.0 kp=[0x1.4003b7ac6f569p+2,0x1.4003b7ac6f56ep+2] km=[0x1.3ffc47764011fp+2,0x1.3ffc477640124p+2] j=[0x1.298876fbc8p-8,0x1.298876fbe3p-8] C_curv=[0x1.b87d13c344a2ep+9,0x1.b87d13c799475p+9]
+PASS real-Q cover [2.0,3.0] (200 slices) min_C_curv_lo=0x1.20d4f3c7bb9c8p-1
+PASS box-partition Q=2 tau=3 a=0.020 bc=D j_box=[0x1.3076af9b32fe9p-1,0x1.3076af9b33651p-1] ratio_ub=[0x1.0fe683ac22abp+1,0x1.0fe683b140afep+1]
+PASS box-partition Q=2 tau=3 a=0.020 bc=N j_box=[0x1.3076af9b24ca8p-1,0x1.3076af9b418f8p-1] ratio_ub=[0x1.0fe683ac16047p+1,0x1.0fe683b14d5f1p+1]
+PASS box-partition Q=2 tau=3 a=0.002 bc=D j_box=[0x1.3076af9b32fe9p-1,0x1.3076af9b33651p-1] ratio_ub=[0x1.777e3d7503b32p-2,0x1.777e3d87e28a4p-2]
+PASS box-partition Q=2 tau=3 a=0.002 bc=N j_box=[0x1.3076af9b24ca8p-1,0x1.3076af9b418f8p-1] ratio_ub=[0x1.777e3d74f23abp-2,0x1.777e3d87f40e9p-2]
+FAIL: pi enclosure invalid [0x1.999999999999ap+1, 0x1.9ae147ae147aep+1]
+SELFTEST PASS: sabotaged mutant 1 rejected
+PASS exp(-1) remainder cross-check [0x1.78b56362cec04p-2, 0x1.78b56362cef6ep-2]
+FAIL: c=0 curvature bound failed: D=[0x1.8e3cfb5aa6f3ep-6, 0x1.8e3cfb5aa7116p-6], N=[0x1.8d0dade2009ccp-2, 0x1.8d0dade200a91p-2]
+SELFTEST PASS: sabotaged mutant 2 rejected
+PASS exp(-1) remainder cross-check [0x1.78b56362cec04p-2, 0x1.78b56362cef6ep-2]
+PASS c=0 D_lb=[0x1.8e3cfb5aa6f3ep-6, 0x1.8e3cfb5aa7116p-6] (> 0.0243)
+PASS c=0 N_lb=[0x1.8d0dade2009ccp-2, 0x1.8d0dade200a91p-2] (> 0.3877)
+FAIL: root bracket failed at Q=2.0
+SELFTEST PASS: sabotaged mutant 3 rejected
+PASS exp(-1) remainder cross-check [0x1.78b56362cec04p-2, 0x1.78b56362cef6ep-2]
+PASS c=0 D_lb=[0x1.8e3cfb5aa6f3ep-6, 0x1.8e3cfb5aa7116p-6] (> 0.0243)
+PASS c=0 N_lb=[0x1.8d0dade2009ccp-2, 0x1.8d0dade200a91p-2] (> 0.3877)
+PASS Q=2.0 kp=[0x1.1bde16ad89318p+0,0x1.1bde16ad8935ep+0] km=[0x1.97f7c26efbd9ap-1,0x1.97f7c26efc19ap-1] j=[0x1.3076af9b32e71p-1,0x1.3076af9b3360ap-1] C_curv=[0x1.33e2f6217826p+0,0x1.33e2f621a7adp+0]
+PASS Q=3.0 kp=[0x1.90c541129ed97p+0,0x1.90c541129edfep+0] km=[0x1.6924ece37498dp+0,0x1.6924ece374a4dp+0] j=[0x1.d7bf67a9b5d24p-2,0x1.d7bf67a9b6abp-2] C_curv=[0x1.efb619b86cf6bp+2,0x1.efb619b875d84p+2]
+PASS Q=4.0 kp=[0x1.0460f4bbea4bap+1,0x1.0460f4bbea4cbp+1] km=[0x1.f5d92ecfdc2ccp+0,0x1.f5d92ecfdc3ccp+0] j=[0x1.2e22377ac91e8p-2,0x1.2e22377aca3dp-2] C_curv=[0x1.a35756d166f4ap+3,0x1.a35756d174344p+3]
+PASS Q=6.0 kp=[0x1.80f02042d4f66p+1,0x1.80f02042d502cp+1] km=[0x1.7f089f274c1f6p+1,0x1.7f089f274c202p+1] j=[0x1.6d9d60c54518p-4,0x1.6d9d60c54f08p-4] C_curv=[0x1.64c60bb0074c2p+5,0x1.64c60bb04bf81p+5]
+PASS Q=10.0 kp=[0x1.4003b7ac6f569p+2,0x1.4003b7ac6f56ep+2] km=[0x1.3ffc47764011fp+2,0x1.3ffc477640124p+2] j=[0x1.298876fbc8p-8,0x1.298876fbe3p-8] C_curv=[0x1.b87d13c344a2ep+9,0x1.b87d13c799475p+9]
+PASS real-Q cover [2.0,3.0] (200 slices) min_C_curv_lo=0x1.20d4f3c7bb9c8p-1
+FAIL: partition threshold check at Q=2, a=0.0200
+SELFTEST PASS: sabotaged mutant 4 rejected
+FAIL: exp(-1) Taylor remainder cross-check disjoint split=[0x1.78b56362cee2fp-2,0x1.78b56362cf03p-2] dir15=[0x1.78b56362cec04p-2,0x1.78b56362cec12p-2]
+SELFTEST PASS: sabotaged mutant 5 rejected
+SELFTEST ALL PASS (control passed, 5/5 mutants rejected)
+PASS exp(-1) remainder cross-check [0x1.78b56362cec04p-2, 0x1.78b56362cef6ep-2]
+PASS c=0 D_lb=[0x1.8e3cfb5aa6f3ep-6, 0x1.8e3cfb5aa7116p-6] (> 0.0243)
+PASS c=0 N_lb=[0x1.8d0dade2009ccp-2, 0x1.8d0dade200a91p-2] (> 0.3877)
+PASS Q=2.0 kp=[0x1.1bde16ad89318p+0,0x1.1bde16ad8935ep+0] km=[0x1.97f7c26efbd9ap-1,0x1.97f7c26efc19ap-1] j=[0x1.3076af9b32e71p-1,0x1.3076af9b3360ap-1] C_curv=[0x1.33e2f6217826p+0,0x1.33e2f621a7adp+0]
+PASS Q=3.0 kp=[0x1.90c541129ed97p+0,0x1.90c541129edfep+0] km=[0x1.6924ece37498dp+0,0x1.6924ece374a4dp+0] j=[0x1.d7bf67a9b5d24p-2,0x1.d7bf67a9b6abp-2] C_curv=[0x1.efb619b86cf6bp+2,0x1.efb619b875d84p+2]
+PASS Q=4.0 kp=[0x1.0460f4bbea4bap+1,0x1.0460f4bbea4cbp+1] km=[0x1.f5d92ecfdc2ccp+0,0x1.f5d92ecfdc3ccp+0] j=[0x1.2e22377ac91e8p-2,0x1.2e22377aca3dp-2] C_curv=[0x1.a35756d166f4ap+3,0x1.a35756d174344p+3]
+PASS Q=6.0 kp=[0x1.80f02042d4f66p+1,0x1.80f02042d502cp+1] km=[0x1.7f089f274c1f6p+1,0x1.7f089f274c202p+1] j=[0x1.6d9d60c54518p-4,0x1.6d9d60c54f08p-4] C_curv=[0x1.64c60bb0074c2p+5,0x1.64c60bb04bf81p+5]
+PASS Q=10.0 kp=[0x1.4003b7ac6f569p+2,0x1.4003b7ac6f56ep+2] km=[0x1.3ffc47764011fp+2,0x1.3ffc477640124p+2] j=[0x1.298876fbc8p-8,0x1.298876fbe3p-8] C_curv=[0x1.b87d13c344a2ep+9,0x1.b87d13c799475p+9]
+PASS real-Q cover [2.0,3.0] (200 slices) min_C_curv_lo=0x1.20d4f3c7bb9c8p-1
+PASS box-partition Q=2 tau=3 a=0.020 bc=D j_box=[0x1.3076af9b32fe9p-1,0x1.3076af9b33651p-1] ratio_ub=[0x1.0fe683ac22abp+1,0x1.0fe683b140afep+1]
+PASS box-partition Q=2 tau=3 a=0.020 bc=N j_box=[0x1.3076af9b24ca8p-1,0x1.3076af9b418f8p-1] ratio_ub=[0x1.0fe683ac16047p+1,0x1.0fe683b14d5f1p+1]
+PASS box-partition Q=2 tau=3 a=0.002 bc=D j_box=[0x1.3076af9b32fe9p-1,0x1.3076af9b33651p-1] ratio_ub=[0x1.777e3d7503b32p-2,0x1.777e3d87e28a4p-2]
+PASS box-partition Q=2 tau=3 a=0.002 bc=N j_box=[0x1.3076af9b24ca8p-1,0x1.3076af9b418f8p-1] ratio_ub=[0x1.777e3d74f23abp-2,0x1.777e3d87f40e9p-2]

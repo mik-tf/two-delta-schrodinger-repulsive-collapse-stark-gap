@@ -1,0 +1,32 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrodinger Operator with Two Symmetric Delta Interactions
+Date: 2026-12-30
+Status: PASS
+
+1. Lemma lem:form (Operator domain, relative form bound, simplicity, nodal order):
+   - Boundary a in (0, 1): excludes a = 0 (coincident midpoint 2*c*delta(x)) and a = 1 (delta hits outer boundary at +-1), so ell = min(a, 1-a) > 0 strictly holds.
+   - Coupling c in R: signed (positive, zero, and negative) allowed; infinitesimal trace bound |u(+-a)|^2 <= (2/eps)||u||^2 + eps||u'||^2 holds for all eps in (0, ell).
+   - Outer BCs D and N: for N with c = 0, E_1 = 0 is simple (constant eigenfunction); simplicity holds for all (a, c, V).
+   - Nodal count at u(+-a) = 0: jump condition u'(+-a+) - u'(+-a-) = c u(+-a) = 0 leaves u' continuous, so Prufer angle satisfies theta' = 1 > 0 through theta = 0 mod pi.
+
+2. Lemma lem:window (Spectral-sum curvature window):
+   - Ordering E_1 < E_2 < E_3: strictly satisfied by Lemma lem:form simplicity for all (a, c).
+   - Parseval bounds m <= 1, U <= 1, V <= 1: since |x| <= 1 on [-1, 1], ||x u_j||^2 <= ||u_j||^2 = 1.
+   - Denominator bounds: E_j - E_1 >= E_2 - E_1 = J > 0 and E_j - E_2 >= E_3 - E_2 = L > 0 for all j >= 3.
+
+3. Theorem thm:even (Universal even safety):
+   - Endpoint x = 1: for D, u_1(1) = u_2(1) = 0 gives W(1) = 0; for N, u_1'(1) = u_2'(1) = 0 gives W(1) = 0.
+   - Crossing at x = a: W(a+) - W(a-) = u_1(a)(c u_2(a)) - (c u_1(a)) u_2(a) = 0 identically for all c in R.
+   - Parity of u_1, u_2: even potential sV commutes with reflection; u_1 has 0 interior zeros so cannot be odd; u_2 has 1 interior zero so cannot be even (non-zero zeros pair up, and u_2(0)=u_2'(0)=0 forces u_2=0).
+   - Nonconstant V: continuous nondecreasing V on [0, 1] with V(0) < V(1) implies either V(0) < V(x_0(s)) or V(x_0(s)) < V(1), giving strict positivity on a nondegenerate subinterval.
+
+4. Theorem thm:repulsive (Repulsive barrier collapse):
+   - Open band boundaries: at a = 1/3 (D) and a = 1/2 (N), mu_1^cen = mu_1^out (ground degeneracy in decoupled limit); at a = 1/2 (D) and a = 2/3 (N), mu_1^out = mu_2^cen (first excited three-way collision). Open bands 1/3 < a < 1/2 (D) and 1/2 < a < 2/3 (N) strictly avoid both degeneracies.
+   - Witness (D, 0.50, 6) lies on upper boundary a = 1/2 and is explicitly footnoted in Table 1 as a finite-c boundary illustration rather than an interior divergent sequence.
+
+5. Theorem thm:twoscale (Two-scale reversal and Stark crash):
+   - c = 0: N has E_1 = 0, u_1 = 1/sqrt(2); J = pi^2/4 > 0, E_3 - E_2 = 3 pi^2/4 > 0; tested via exact E = 0 branch in common.py.
+   - c = -1/(2a): odd channel q >= int_0^1 |u'|^2 >= 0 excludes negative odd eigenvalues for every a in (0, 1); even channel rank-one perturbation has at most 1 negative eigenvalue and scaling Q = 1/2 yields a^2 E_1^even(a) -> -kappa_0^2 < 0; interlacing traps E_2^even in (E_1^even(0), E_2^even(0)).
+   - c = -Q/a: Q > 1 strictly ensures both kappa_+ > kappa_- > 0 exist uniquely (Q = 1 has 2k - (1 - e^{-2k}) > 0 everywhere on k > 0, verified in check_asymptotics.py); C_curv(Q) > 0 is proved analytically for all real Q >= 3 (> 3.94) and enclosed over [2, 3] by 200 monotone C99 subintervals (> 0.564); rank-two perturbation of -d^2/dy^2 >= 0 ensures E_3 >= 0.
+   - Finite tilt t = tau/a^2: strict tau > kappa_+^2 ensures K + 2*tau*r <= tau for small r = sqrt(a) > 0 (equality tau = K fails for every r > 0); disjointness -1 + r < -a and r > a holds for a < (3 - sqrt(5))/2; W^{1,infty} IMS partition requires only H^1 regularity with eta_1^2 + eta_2^2 = 1; C99 validates finite-box ratios at a = 0.02 and a = 0.002 (< 0.37 < 1) using true eq. (9) denominators.
+   - Lean 4 scope: TwoDeltaGap/Core.lean builds with 0 sorry and standard axioms only (including Real.pi bounds > 0.0243 and > 0.3877); lean/Challenge.lean is a separate unimported statement-only challenge file containing `by sorry` stubs whose signatures match Core.lean identically (`lean-challenge-check`).

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrödinger Operator with Two Symmetric Delta Interactions"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+repository-code: "https://github.com/mik-tf/two-delta-schrodinger-repulsive-collapse-stark-gap"
+license: CC-BY-4.0
+keywords:
+  - fundamental gap
+  - point interactions
+  - Dirac delta potentials
+  - Stark effect
+  - spectral stability
+  - Sturm-Liouville theory

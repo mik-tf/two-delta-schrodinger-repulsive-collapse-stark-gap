@@ -1,0 +1,11 @@
+  Witness (D, a=0.50, c=   6.0, t=  20.0): Gamma(0)=12.8858066773, Gamma''(0)=-0.02814719843, Gamma(t)=10.4055112627, ratio=0.807517, rel_dt_diff=6.93e-6
+[PASS] Witness (D, 0.50, 6.0) -- Gamma''(0)=-0.028147198, Gamma(t)/Gamma(0)=0.807517
+  Witness (N, a=0.65, c=   6.0, t=   4.0): Gamma(0)=5.32880229106, Gamma''(0)=-0.09450468534, Gamma(t)=4.94848300203, ratio=0.928629, rel_dt_diff=0.000126
+[PASS] Witness (N, 0.65, 6.0) -- Gamma''(0)=-0.094504685, Gamma(t)/Gamma(0)=0.928629
+  Witness (D, a=0.15, c= -10.0, t= 100.0): Gamma(0)=26.058928797, Gamma''(0)=0.00117210778, Gamma(t)=12.2704437656, ratio=0.470873, rel_dt_diff=2.71e-6
+[PASS] Witness (D, 0.15, -10.0) -- Gamma''(0)=0.0011721078, Gamma(t)/Gamma(0)=0.470873
+  Witness (N, a=0.15, c= -11.5, t=  70.0): Gamma(0)=26.6155992115, Gamma''(0)=0.001647001027, Gamma(t)=6.09496728206, ratio=0.229000, rel_dt_diff=3.79e-6
+[PASS] Witness (N, 0.15, -11.5) -- Gamma''(0)=0.001647001, Gamma(t)/Gamma(0)=0.229000
+  Witness (D, a=0.02, c=-100.0, t=7500.0): Gamma(0)=1486.63875507, Gamma''(0)=1.068525694e-6, Gamma(t)=670.4602278, ratio=0.450991, rel_dt_diff=4.38e-8
+[PASS] Witness (D, 0.02, -100.0) -- Gamma''(0)=1.0685257e-6, Gamma(t)/Gamma(0)=0.450991
+ALL PASS check_witnesses.py: 5/5 checks passed

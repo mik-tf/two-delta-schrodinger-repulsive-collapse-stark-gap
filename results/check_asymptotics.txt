@@ -1,0 +1,24 @@
+[PASS] Theorem 1: even nondecreasing V strictly increases Gamma across (D/N, a, c) -- 54 cases passed
+  Repulsive D a=0.40 c=  6: E3-E2=5.854386, Gamma(0)=9.591733, Gamma''(0)=-0.051973
+  Repulsive D a=0.40 c= 15: E3-E2=2.396885, Gamma(0)=10.868311, Gamma''(0)=-0.291090
+  Repulsive D a=0.40 c= 40: E3-E2=0.537382, Gamma(0)=11.604936, Gamma''(0)=-1.681285
+  Repulsive D a=0.40 c=100: E3-E2=0.100653, Gamma(0)=11.847055, Gamma''(0)=-9.520592
+[PASS] Theorem 2 (D, a=0.40): E3-E2 -> 0 and Gamma''(0) -> -inf as c -> +inf -- Gamma''(0): -0.052 -> -9.521
+  Repulsive N a=0.60 c=  6: E3-E2=3.236327, Gamma(0)=4.156778, Gamma''(0)=-0.059747
+  Repulsive N a=0.60 c= 15: E3-E2=1.281656, Gamma(0)=5.749471, Gamma''(0)=-0.877164
+  Repulsive N a=0.60 c= 40: E3-E2=0.287952, Gamma(0)=7.285910, Gamma''(0)=-5.053593
+  Repulsive N a=0.60 c=100: E3-E2=0.054531, Gamma(0)=8.032041, Gamma''(0)=-28.039287
+[PASS] Theorem 2 (N, a=0.60): E3-E2 -> 0 and Gamma''(0) -> -inf as c -> +inf -- Gamma''(0): -0.060 -> -28.039
+[PASS] Theorem 3(a): c=0 lower bounds (D > 0.0243, N > 0.3877) -- D_lb=0.02430653, N_lb=0.38774749
+  Half-scale D a=0.10, c= -5.00: E1=-13.6044, |E3-E2|=8.46055, Gamma''(0)=-0.042379
+  Half-scale D a=0.04, c=-12.50: E1=-85.2933, |E3-E2|=3.46428, Gamma''(0)=-0.148160
+  Half-scale N a=0.10, c= -5.00: E1=-13.6887, |E3-E2|=2.63137, Gamma''(0)=-0.343952
+  Half-scale N a=0.04, c=-12.50: E1=-85.2933, |E3-E2|=0.89453, Gamma''(0)=-1.127574
+[PASS] Theorem 3(b): c=-1/(2a) forces Gamma''(0) < 0 for both D and N
+  Two-scale D Q=2 a=0.04: Gamma(0)=371.6597, Gamma''(0)=+1.7096e-05, Gamma(t)/Gamma(0)=0.715903
+  Two-scale D Q=2 a=0.02: Gamma(0)=1486.6388, Gamma''(0)=+1.0685e-06, Gamma(t)/Gamma(0)=0.450991
+  Two-scale N Q=2 a=0.04: Gamma(0)=371.6597, Gamma''(0)=+1.7096e-05, Gamma(t)/Gamma(0)=0.912104
+  Two-scale N Q=2 a=0.02: Gamma(0)=1486.6388, Gamma''(0)=+1.0685e-06, Gamma(t)/Gamma(0)=0.574589
+[PASS] Theorem 3(c)-(d): c=-Q/a has Gamma''(0) > 0 and finite tilt Gamma(tau/a^2)/Gamma(0) -> 0
+[PASS] Boundary suite: E=0 branch, Q=1 no-odd-root, tau=K strictness, band degeneracies
+ALL PASS check_asymptotics.py: 7/7 checks passed

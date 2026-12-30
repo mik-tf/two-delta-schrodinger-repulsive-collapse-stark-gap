@@ -1,0 +1,17 @@
+⚠ [18250/18254] Built TwoDeltaGap.Core (5.4s)
+warning: TwoDeltaGap/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran TwoDeltaGap.Core:irArts
+warning: TwoDeltaGap/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built TwoDeltaGap (3.2s)
+Build completed successfully (18254 jobs).
+'TwoDeltaGap.spectral_sum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.pair_curvature_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.two_negative_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.wall_partition_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.wall_partition_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.two_scale_splitting_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.c0_dirichlet_curvature_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.c0_neumann_curvature_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.c0_dirichlet_real_pi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDeltaGap.c0_neumann_real_pi_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEANCHECKER_OK

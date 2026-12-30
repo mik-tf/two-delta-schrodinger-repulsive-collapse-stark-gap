@@ -1,0 +1,31 @@
+{
+  "title": "Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrödinger Operator with Two Symmetric Delta Interactions",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/two-delta-schrodinger-repulsive-collapse-stark-gap",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze the fundamental spectral gap Gamma(V; a, c) = E_2 - E_1 of the one-dimensional Schrödinger operator H_{a,c,V} = -d^2/dx^2 + V(x) + c(delta(x-a) + delta(x+a)) on L^2(-1, 1) with symmetric point interactions at plus/minus a in (0, 1) and either Dirichlet or Neumann outer boundary conditions. First, for every a in (0, 1), every real coupling c, and every continuous even potential V nondecreasing on [0, 1], we prove universal even gap safety Gamma(V; a, c) &gt;= Gamma(0; a, c), strict unless V is constant. Second, under linear tilt V_t(x) = t x, repulsive barriers (c -&gt; +infinity) cause E_3 - E_2 -&gt; 0 on the open bands 1/3 &lt; a &lt; 1/2 (Dirichlet) and 1/2 &lt; a &lt; 2/3 (Neumann), driving Gamma''(0) -&gt; -infinity and breaking convex gap safety. Third, in the two-scale attractive regime c = -Q/a (Q &gt; 1 fixed large, a -&gt; 0^+), Gamma''(0) reverses sign at least twice on (-Q/a, 0) (positive at c = 0, negative at c = -1/(2a), and positive at c = -Q/a via double-well Stark repulsion), yet finite tilt t = tau/a^2 (tau &gt; kappa_+^2) forces Gamma(tau/a^2)/Gamma(0) -&gt; 0 via partition-of-unity wall bounds.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "fundamental gap",
+    "point interactions",
+    "Dirac delta potentials",
+    "Stark effect",
+    "spectral stability",
+    "Sturm-Liouville theory"
+  ],
+  "language": "eng"
+}
