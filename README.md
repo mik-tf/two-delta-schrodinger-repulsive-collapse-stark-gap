@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822984.svg)](https://doi.org/10.5281/zenodo.25822984)
+
+Archived at [doi:10.5281/zenodo.25822984](https://doi.org/10.5281/zenodo.25822984).
 
 We study the fundamental spectral gap $\Gamma(V; a, c) = E_2 - E_1$ of the one-dimensional Schrödinger operator $H_{a,c,V} = -d^2/dx^2 + V(x) + c(\delta(x - a) + \delta(x + a))$ on $L^2(-1, 1)$ with $a \in (0, 1)$, $c \in \mathbb{R}$, and Dirichlet or Neumann outer boundary conditions.
 
@@ -36,7 +40,7 @@ make lean       # builds TwoDeltaGap in Lean 4 and runs AxiomsCheck + leanchecke
 
 ## Cite as
 
-Michaël Perreault, *Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrödinger Operator with Two Symmetric Delta Interactions*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrödinger Operator with Two Symmetric Delta Interactions*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

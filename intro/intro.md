@@ -2,7 +2,7 @@
 title: "Can two symmetric pins stabilize a quantum wire?"
 description: "A plain-language introduction to the paper: symmetric walls stabilize a quantum interval against symmetric potentials, yet repulsive barriers collapse under a slight tilt while strongly attractive pairs hide a sudden collapse behind local stability."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Can two symmetric pins stabilize a quantum wire?"
 
 **Keywords.** fundamental gap; point interactions; Dirac delta potentials; Stark effect; quantum wells.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822984](https://doi.org/10.5281/zenodo.25822984). This text is licensed under CC BY 4.0.*
 
 # The gap of a quantum wire {#sec.wire}
 

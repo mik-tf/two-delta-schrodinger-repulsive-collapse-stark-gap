@@ -2,7 +2,7 @@
 title: "Even Safety, Repulsive Barrier Collapse, and Two-Scale Double-Well Stark Gap Separation for the 1D Schrödinger Operator with Two Symmetric Delta Interactions"
 description: "We prove universal even-potential gap safety, repulsive-barrier curvature collapse on open interior bands, and two-scale double-well Stark separation with positive local curvature and finite-tilt gap crash for the 1D Schrodinger operator with two symmetric Dirac delta interactions."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 47E05, 81Q10 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822984](https://doi.org/10.5281/zenodo.25822984). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -327,7 +327,7 @@ Two symmetric Dirac delta interactions divide the one-dimensional fundamental ga
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and Python verification scripts in `code/`, their archived outputs in `results/`, the figures in `figures/`, and a plain-language introduction in `intro/`. The Python checks require Python 3 with NumPy, SymPy, and mpmath (`code/make_figures.py` additionally uses Matplotlib). `make check` runs the 50-digit working-precision Python checks, `make c99` runs the C99 parity and sabotage checks, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/two-delta-schrodinger-repulsive-collapse-stark-gap; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 certifier and Python verification scripts in `code/`, their archived outputs in `results/`, the figures in `figures/`, and a plain-language introduction in `intro/`. The Python checks require Python 3 with NumPy, SymPy, and mpmath (`code/make_figures.py` additionally uses Matplotlib). `make check` runs the 50-digit working-precision Python checks, `make c99` runs the C99 parity and sabotage checks, `make figures` redraws the figures, and `make lean` builds the Lean project. The code and data are archived at https://github.com/mik-tf/two-delta-schrodinger-repulsive-collapse-stark-gap (DOI: 10.5281/zenodo.25822984).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
